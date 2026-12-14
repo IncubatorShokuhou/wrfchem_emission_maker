@@ -1,6 +1,6 @@
 # 验证与局限 / Validation and limitations
 
-[中文](#中文) · [English](#english) · [项目首页 / Project README](../README.md)
+[中文](#中文) · [English](#english) · [项目首页](../README.md) · [化学机制怎么配](chemistry.md)
 
 ## 中文
 
