@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+netCDF4>=1.6
+f90nml>=1.4
+pyproj>=3.5
+shapely>=2.0
+xlrd>=2.0

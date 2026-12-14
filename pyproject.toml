@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wrfchem-emission-maker"
+version = "0.1.0"
+description = "Conservative MEIC and HTAP emissions preprocessing for WRF-Chem RADM2"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+wrf-emissions = "wrf_emissions.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["wrf_emissions*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.data-files]
+"share/wrf-emissions" = ["config.ini"]

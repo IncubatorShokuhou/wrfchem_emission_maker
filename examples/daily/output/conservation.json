@@ -1,0 +1,5969 @@
+{
+  "mode": "daily",
+  "MEIC_archive": "data/meic/meic_v2p0.zip",
+  "HTAP_year": 2018,
+  "HTAP_VOC_region": "Asia",
+  "NO2_molar_fraction": 0.1,
+  "domains_by_UTC_month": {
+    "2023-01": {
+      "d01": {
+        "MEIC": {
+          "total": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 87535347370.56245,
+              "mapped": 87535347370.56247
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 2171972446.6187224,
+              "mapped": 2171972446.618721
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 6566162476.778884,
+              "mapped": 6566162476.778885
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 8156197392.989938,
+              "mapped": 8156197392.989937
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 906244154.7766596,
+              "mapped": 906244154.7766597
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 4596.482108636541,
+              "mapped": 4596.482108636541
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 18385.928434546164,
+              "mapped": 18385.928434546164
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 10467.23755859941,
+              "mapped": 10467.237558599412
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 41868.95023439764,
+              "mapped": 41868.95023439765
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 14484.722428036936,
+              "mapped": 14484.722428036936
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 57938.88971214774,
+              "mapped": 57938.88971214774
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 34000.18975404538,
+              "mapped": 34000.18975404539
+            },
+            "E_CH4": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 305961202.4419845,
+              "mapped": 305961202.44198453
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 724424849.9021072,
+              "mapped": 724424849.902107
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 860924054.1507558,
+              "mapped": 860924054.1507559
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 1043880004.065944,
+              "mapped": 1043880004.065944
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 682023727.5298859,
+              "mapped": 682023727.5298858
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 461265727.69285995,
+              "mapped": 461265727.69286
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 448943996.6247008,
+              "mapped": 448943996.6247009
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 1485210969.0379155,
+              "mapped": 1485210969.0379155
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 797064498.4455678,
+              "mapped": 797064498.445568
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 118580763.3288685,
+              "mapped": 118580763.32886846
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 76515220.75801924,
+              "mapped": 76515220.75801924
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 113994901.44445103,
+              "mapped": 113994901.44445102
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 5850430.68077734,
+              "mapped": 5850430.680777338
+            },
+            "E_CSL": {
+              "units": "mol",
+              "source_overlap": 34972940.19230513,
+              "mapped": 34972940.19230514
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 35419966.03180201,
+              "mapped": 35419966.03180204
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "MEIC_max_coverage_error": 3.3306690738754696e-16,
+        "HTAP": {
+          "1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 154417234.7745288,
+              "mapped": 154417234.7745288
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 821014353.574343,
+              "mapped": 821014353.574343
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 429206.1875204808,
+              "mapped": 429206.1875204808
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 1653535370.7519388,
+              "mapped": 1653535370.7519388
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 183726152.305771,
+              "mapped": 183726152.305771
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 322.8659108391071,
+              "mapped": 322.8659108391071
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 1291.4636433564283,
+              "mapped": 1291.4636433564283
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 161.42251148668643,
+              "mapped": 161.42251148668646
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 645.6900459467457,
+              "mapped": 645.6900459467458
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 1130.1901168983181,
+              "mapped": 1130.1901168983181
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 4520.760467593273,
+              "mapped": 4520.760467593273
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 7782732.318812831,
+              "mapped": 7782732.31881283
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 5414480.308667945,
+              "mapped": 5414480.308667945
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 4578327.546056991,
+              "mapped": 4578327.546056991
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 22058078.173730925,
+              "mapped": 22058078.17373092
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 45196.19760524683,
+              "mapped": 45196.19760524683
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 82943.34009691169,
+              "mapped": 82943.34009691169
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 5932.424351347672,
+              "mapped": 5932.424351347671
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 141488.8374848979,
+              "mapped": 141488.8374848979
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 786390.6644480171,
+              "mapped": 786390.6644480171
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 1231069.4365185802,
+              "mapped": 1231069.4365185802
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 195345.01634517257,
+              "mapped": 195345.01634517257
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 3832309.9425521223,
+              "mapped": 3832309.9425521223
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 807625.2356164844,
+              "mapped": 807625.2356164844
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 128894.90930713425,
+              "mapped": 128894.90930713425
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 3258.9995046799177,
+            "unmapped_nmvoc_tonnes": 15.213040113926084
+          },
+          "3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 238349559.1093552,
+              "mapped": 238349559.1093552
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 119089278.57457152,
+              "mapped": 119089278.5745715
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 6541997.369847897,
+              "mapped": 6541997.369847897
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 250696604.21125698,
+              "mapped": 250696604.21125695
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 27855178.24569522,
+              "mapped": 27855178.24569522
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 3.2312708729916215,
+              "mapped": 3.231270872991621
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 12.925083491966486,
+              "mapped": 12.925083491966484
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 47.36235913863686,
+              "mapped": 47.36235913863686
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 189.44943655454745,
+              "mapped": 189.44943655454745
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 174.24585428771957,
+              "mapped": 174.24585428771957
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 696.9834171508783,
+              "mapped": 696.9834171508783
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 400.7069279296091,
+              "mapped": 400.7069279296091
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 2518978.491238825,
+              "mapped": 2518978.491238825
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 751992.6039912456,
+              "mapped": 751992.6039912455
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 441752.71343181387,
+              "mapped": 441752.7134318139
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 631787.1066725028,
+              "mapped": 631787.1066725028
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 1250145.730089521,
+              "mapped": 1250145.7300895208
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 536933.5670409951,
+              "mapped": 536933.567040995
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 8329.908324281878,
+              "mapped": 8329.90832428188
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 723346.2901660767,
+              "mapped": 723346.2901660769
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 1673538.204274774,
+              "mapped": 1673538.2042747743
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 554811.5657219779,
+              "mapped": 554811.565721978
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 785658.45400678,
+              "mapped": 785658.45400678
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 210699.3193466009,
+              "mapped": 210699.3193466009
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 528187.2204112222,
+              "mapped": 528187.2204112222
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.31780589997607267,
+            "input_nmvoc_tonnes": 793.6130839861282,
+            "unmapped_nmvoc_tonnes": 213.12796815681068
+          },
+          "4.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 4454223914.3524885,
+              "mapped": 4454223914.352488
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 275613105.40347075,
+              "mapped": 275613105.40347075
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 213528394.53536212,
+              "mapped": 213528394.53536215
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 438781673.0968026,
+              "mapped": 438781673.0968026
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 48753519.23297806,
+              "mapped": 48753519.23297807
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 65.8628271478838,
+              "mapped": 65.86282714788379
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 263.4513085915352,
+              "mapped": 263.45130859153517
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 425.44210761303304,
+              "mapped": 425.4421076130331
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 1701.7684304521322,
+              "mapped": 1701.7684304521324
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 602.2913075967936,
+              "mapped": 602.2913075967934
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 2409.1652303871742,
+              "mapped": 2409.165230387174
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 4123.828041088787,
+              "mapped": 4123.828041088787
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 49051160.52703221,
+              "mapped": 49051160.52703222
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 5726027.295535769,
+              "mapped": 5726027.295535769
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 8090858.6385776615,
+              "mapped": 8090858.638577661
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 19361612.28467369,
+              "mapped": 19361612.28467369
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 17676156.421587564,
+              "mapped": 17676156.421587568
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 7407896.238215586,
+              "mapped": 7407896.238215586
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 142734.6384900626,
+              "mapped": 142734.6384900626
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 6756634.37675973,
+              "mapped": 6756634.376759731
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 12651862.114355024,
+              "mapped": 12651862.11435502
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 6658888.973787233,
+              "mapped": 6658888.973787233
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 1253219.9999045585,
+              "mapped": 1253219.9999045585
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 3300387.884287223,
+              "mapped": 3300387.8842872237
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 3600333.5310836914,
+              "mapped": 3600333.531083692
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 802666.2827622569,
+              "mapped": 802666.282762257
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 12214.904683135574,
+            "unmapped_nmvoc_tonnes": 4224.435514296002
+          },
+          "4.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 25284124.38131435,
+              "mapped": 25284124.38131435
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 1428313.7360905341,
+              "mapped": 1428313.7360905341
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1810747.1455450582,
+              "mapped": 1810747.1455450587
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 2880958.9453188395,
+              "mapped": 2880958.9453188395
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 320106.549479871,
+              "mapped": 320106.549479871
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 11.597772189793469,
+              "mapped": 11.597772189793469
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 46.391088759173876,
+              "mapped": 46.391088759173876
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 19.80304755891523,
+              "mapped": 19.803047558915235
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 79.21219023566093,
+              "mapped": 79.21219023566094
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 55.52585666872157,
+              "mapped": 55.52585666872156
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 222.1034266748863,
+              "mapped": 222.10342667488624
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 53.50263482834191,
+              "mapped": 53.5026348283419
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 30804757.256453406,
+              "mapped": 30804757.25645341
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 1282469.1505161393,
+              "mapped": 1282469.1505161393
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 8362208.211308714,
+              "mapped": 8362208.211308713
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 33227627.511725992,
+              "mapped": 33227627.511725985
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 5090161.242845671,
+              "mapped": 5090161.242845671
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 4123018.4592862227,
+              "mapped": 4123018.4592862222
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 162498.5791102249,
+              "mapped": 162498.5791102249
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 7565993.434304772,
+              "mapped": 7565993.434304771
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 43551317.48837283,
+              "mapped": 43551317.48837284
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 16698645.118136559,
+              "mapped": 16698645.118136559
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 16278.517852331344,
+            "unmapped_nmvoc_tonnes": 4953.932342307373
+          },
+          "4.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1041.9754222875686,
+              "mapped": 1041.9754222875686
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.01588001783129826,
+              "mapped": 0.015880017831298256
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.06352007132519304,
+              "mapped": 0.06352007132519302
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 356361773.3299984,
+              "mapped": 356361773.3299983
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 1175758.398810137,
+              "mapped": 1175758.398810137
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 7159522.428204097,
+              "mapped": 7159522.428204098
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 37939964.68238746,
+              "mapped": 37939964.68238746
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 538576.4961663745,
+              "mapped": 538576.4961663745
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 1833621.672832537,
+              "mapped": 1833621.672832537
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 3216416.4214377496,
+              "mapped": 3216416.4214377496
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 54939995.171793595,
+              "mapped": 54939995.171793595
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 95975503.30412763,
+              "mapped": 95975503.30412763
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 99111.50216478138,
+              "mapped": 99111.50216478138
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 87017.87392106518,
+              "mapped": 87017.8739210652
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 30010247.846552845,
+              "mapped": 30010247.84655284
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 377737.78422885423,
+              "mapped": 377737.7842288542
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 45095.778580709026,
+            "unmapped_nmvoc_tonnes": 6507.810394950305
+          },
+          "5.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 4514092300.031358,
+              "mapped": 4514092300.031358
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 4038121.066430322,
+              "mapped": 4038121.066430322
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 17186804.113761306,
+              "mapped": 17186804.11376131
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 804445135.3908151,
+              "mapped": 804445135.3908153
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 89382792.8212017,
+              "mapped": 89382792.8212017
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 112.28965369055088,
+              "mapped": 112.28965369055088
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 449.1586147622035,
+              "mapped": 449.1586147622035
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 39.418396574354304,
+              "mapped": 39.4183965743543
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 157.67358629741722,
+              "mapped": 157.6735862974172
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 39.49353185077102,
+              "mapped": 39.49353185077102
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 157.97412740308408,
+              "mapped": 157.97412740308408
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 62.8514954518712,
+              "mapped": 62.85149545187121
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 18525281.35029581,
+              "mapped": 18525281.35029581
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 3346786.6329838214,
+              "mapped": 3346786.6329838214
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 13236371.937515633,
+              "mapped": 13236371.937515633
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 49031743.97126582,
+              "mapped": 49031743.97126583
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 15153895.41314533,
+              "mapped": 15153895.413145328
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 10947255.862705177,
+              "mapped": 10947255.862705175
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 115753.00352597536,
+              "mapped": 115753.00352597538
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 21220100.522381064,
+              "mapped": 21220100.522381067
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 8981112.663130846,
+              "mapped": 8981112.663130846
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 13699214.539678924,
+              "mapped": 13699214.539678924
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 10555.703307066457,
+            "unmapped_nmvoc_tonnes": 0.8761216222432714
+          },
+          "5.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 188828370.77666074,
+              "mapped": 188828370.77666074
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 29836491.430101532,
+              "mapped": 29836491.43010153
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 37211.22612605046,
+              "mapped": 37211.22612605045
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 137351536.793383,
+              "mapped": 137351536.79338297
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 15261281.865931446,
+              "mapped": 15261281.865931448
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 18.204967997503317,
+              "mapped": 18.204967997503317
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 72.81987199001327,
+              "mapped": 72.81987199001327
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 44.262183010024486,
+              "mapped": 44.26218301002448
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 177.04873204009795,
+              "mapped": 177.04873204009792
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 55.830541168072166,
+              "mapped": 55.83054116807217
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 223.32216467228866,
+              "mapped": 223.3221646722887
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 17.593436255236615,
+              "mapped": 17.593436255236618
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 15665456.625462007,
+              "mapped": 15665456.625462007
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 5619698.562532107,
+              "mapped": 5619698.562532107
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1004735.9668558865,
+              "mapped": 1004735.9668558864
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 954553.1699474634,
+              "mapped": 954553.1699474633
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 5864164.324113403,
+              "mapped": 5864164.324113403
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 59978.661544388946,
+              "mapped": 59978.66154438894
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 182169.9458215444,
+              "mapped": 182169.94582154433
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 6953847.927282156,
+              "mapped": 6953847.927282156
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 2967392.322158036,
+              "mapped": 2967392.322158035
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.000245898962020874,
+            "input_nmvoc_tonnes": 2054.1752618887003,
+            "unmapped_nmvoc_tonnes": 130.24883033291616
+          },
+          "5.4": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 6894239.183350896,
+              "mapped": 6894239.183350896
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 791663.9470556331,
+              "mapped": 791663.947055633
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 50051.64257900514,
+              "mapped": 50051.64257900514
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 10011103.43067909,
+              "mapped": 10011103.430679088
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 1112344.8256310099,
+              "mapped": 1112344.8256310096
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 1.1985484333448033,
+              "mapped": 1.1985484333448033
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 4.794193733379213,
+              "mapped": 4.794193733379213
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 3.8865342790355193,
+              "mapped": 3.8865342790355193
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 15.546137116142077,
+              "mapped": 15.546137116142077
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 2.379465903013342,
+              "mapped": 2.3794659030133416
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 9.517863612053368,
+              "mapped": 9.517863612053366
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 22.023623420001787,
+              "mapped": 22.023623420001787
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 221509.99068641066,
+              "mapped": 221509.9906864107
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 55023.094743181646,
+              "mapped": 55023.09474318164
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 36356.99272961292,
+              "mapped": 36356.99272961292
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 161073.7652341795,
+              "mapped": 161073.7652341795
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 67804.13454025332,
+              "mapped": 67804.13454025332
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 74372.23225368475,
+              "mapped": 74372.23225368474
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 706.4887345959703,
+              "mapped": 706.4887345959703
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 118465.78759006923,
+              "mapped": 118465.78759006925
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 75273.63424652153,
+              "mapped": 75273.63424652151
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 101259.75045218592,
+              "mapped": 101259.75045218592
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 28738.54679875092,
+              "mapped": 28738.54679875092
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 29264.738474617337,
+              "mapped": 29264.738474617334
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 71.93771647811936,
+              "mapped": 71.93771647811936
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 77.37301061202169,
+            "unmapped_nmvoc_tonnes": 18.037660471938167
+          },
+          "6": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 1561495704.7938304,
+              "mapped": 1561495704.7938304
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 43337425.990005486,
+              "mapped": 43337425.99000548
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 22696044.842312187,
+              "mapped": 22696044.842312183
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 614354562.926607,
+              "mapped": 614354562.9266071
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 68261618.10295632,
+              "mapped": 68261618.10295634
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 182.90073272043804,
+              "mapped": 182.90073272043801
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 731.6029308817522,
+              "mapped": 731.6029308817521
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 178.36819070542828,
+              "mapped": 178.36819070542825
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 713.4727628217131,
+              "mapped": 713.472762821713
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 101.93143875251309,
+              "mapped": 101.9314387525131
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 407.72575501005235,
+              "mapped": 407.7257550100524
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 492.5656111794715,
+              "mapped": 492.5656111794715
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 30817552.86804715,
+              "mapped": 30817552.868047155
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 18855294.9302902,
+              "mapped": 18855294.9302902
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 443244.54173066054,
+              "mapped": 443244.54173066054
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 3194543.3105306844,
+              "mapped": 3194543.3105306844
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 44737165.193591446,
+              "mapped": 44737165.19359144
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 9736743.095282704,
+              "mapped": 9736743.095282702
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 550.448119340557,
+              "mapped": 550.4481193405569
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 11800835.880615281,
+              "mapped": 11800835.880615283
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 7081034.616566272,
+              "mapped": 7081034.616566272
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 1795037.3443657267,
+              "mapped": 1795037.3443657265
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 222257.129814426,
+              "mapped": 222257.129814426
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 7688561.1958169155,
+              "mapped": 7688561.1958169155
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 9547798.233118132,
+              "mapped": 9547798.233118132
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 208.14058223413122,
+              "mapped": 208.1405822341312
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 6249.439729842733,
+            "unmapped_nmvoc_tonnes": 471.8250346882925
+          },
+          "7": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 17895656.762684636,
+              "mapped": 17895656.762684636
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 2979499.9126995173,
+              "mapped": 2979499.912699518
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1258990.5701896488,
+              "mapped": 1258990.5701896485
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 18351725.224023774,
+              "mapped": 18351725.224023778
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 2039080.5804470866,
+              "mapped": 2039080.5804470866
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 1.9882116256860802,
+              "mapped": 1.98821162568608
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 7.952846502744321,
+              "mapped": 7.95284650274432
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 6.490528701002938,
+              "mapped": 6.490528701002938
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 25.96211480401175,
+              "mapped": 25.96211480401175
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 17.940779366284765,
+              "mapped": 17.94077936628476
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 71.76311746513906,
+              "mapped": 71.76311746513905
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 39.703470813475214,
+              "mapped": 39.70347081347521
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 24470820.7030969,
+              "mapped": 24470820.7030969
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 19587117.102220617,
+              "mapped": 19587117.102220614
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 1304160.7848372792,
+              "mapped": 1304160.7848372795
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 42420296.82478835,
+              "mapped": 42420296.82478834
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 10415931.901260044,
+              "mapped": 10415931.901260043
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 13178661.675965093,
+              "mapped": 13178661.675965091
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 9174764.071053255,
+              "mapped": 9174764.071053255
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 2565614.872244252,
+              "mapped": 2565614.872244252
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 1182873.6614604446,
+              "mapped": 1182873.6614604446
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 4967652.693999335,
+              "mapped": 4967652.693999335
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 5302.542405635648,
+            "unmapped_nmvoc_tonnes": 230.58612846534328
+          },
+          "8.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 178151498.67426628,
+              "mapped": 178151498.67426628
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 49616.160036684436,
+              "mapped": 49616.160036684414
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 821354.7602049472,
+              "mapped": 821354.760204947
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 3556168.3689535796,
+              "mapped": 3556168.3689535796
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 395129.81877262,
+              "mapped": 395129.81877261994
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 5.552221977436837,
+              "mapped": 5.5522219774368375
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 22.208887909747347,
+              "mapped": 22.20888790974735
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 22.305936979112573,
+              "mapped": 22.305936979112577
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 89.2237479164503,
+              "mapped": 89.22374791645031
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 24.327963958943265,
+              "mapped": 24.32796395894326
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 97.31185583577306,
+              "mapped": 97.31185583577304
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 46.45828540583523,
+              "mapped": 46.45828540583523
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 3079314.9571064506,
+              "mapped": 3079314.957106451
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1854533.1986021802,
+              "mapped": 1854533.1986021805
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 5544059.580682329,
+              "mapped": 5544059.580682329
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 3410136.6832289835,
+              "mapped": 3410136.683228984
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 888943.7751139668,
+              "mapped": 888943.7751139668
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 4540580.05395538,
+              "mapped": 4540580.05395538
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 5937895.807596168,
+              "mapped": 5937895.807596167
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 1580773.1521522957,
+              "mapped": 1580773.152152296
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 1.1433576053848817e-07,
+            "input_nmvoc_tonnes": 1872.6740909795112,
+            "unmapped_nmvoc_tonnes": 0.0
+          },
+          "8.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 220304851.6412854,
+              "mapped": 220304851.64128533
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 19184016.371393017,
+              "mapped": 19184016.37139302
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 2131557.374599225,
+              "mapped": 2131557.3745992244
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.014699282937548908,
+              "mapped": 0.014699282937548908
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.05879713175019563,
+              "mapped": 0.05879713175019563
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.802580815500559,
+              "mapped": 0.8025808155005592
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 3.210323262002236,
+              "mapped": 3.2103232620022366
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 14.293115633051745,
+              "mapped": 14.293115633051746
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 57.17246253220698,
+              "mapped": 57.172462532206985
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 295.21079331780413,
+              "mapped": 295.2107933178041
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 9823638.713420538,
+              "mapped": 9823638.713420536
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 2985641.131788385,
+              "mapped": 2985641.1317883856
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 864314.7429529983,
+              "mapped": 864314.7429529983
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 342491.23807365226,
+              "mapped": 342491.23807365226
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 1148673.947177391,
+              "mapped": 1148673.9471773913
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 4617080.665180648,
+              "mapped": 4617080.665180648
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 4586901.405748216,
+              "mapped": 4586901.4057482155
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 2592456.61584079,
+              "mapped": 2592456.61584079
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 1683.0857860558885,
+            "unmapped_nmvoc_tonnes": 127.65195835762279
+          },
+          "8.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 940351741.8951339,
+              "mapped": 940351741.8951339
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 4123967.4053493994,
+              "mapped": 4123967.4053494
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 458218.6005943778,
+              "mapped": 458218.6005943777
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.02852059809168014,
+              "mapped": 0.02852059809168014
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.11408239236672056,
+              "mapped": 0.11408239236672056
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 1.557224581248211,
+              "mapped": 1.5572245812482113
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 6.228898324992844,
+              "mapped": 6.228898324992845
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 31.996720494969892,
+              "mapped": 31.9967204949699
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 127.98688197987957,
+              "mapped": 127.9868819798796
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 766.4061345153066,
+              "mapped": 766.4061345153066
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 19253759.70764134,
+              "mapped": 19253759.70764134
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 5851682.72181785,
+              "mapped": 5851682.72181785
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 1694006.5548068602,
+              "mapped": 1694006.55480686
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 671262.8784723093,
+              "mapped": 671262.8784723093
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 2251334.03279248,
+              "mapped": 2251334.0327924807
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 9049209.18526246,
+              "mapped": 9049209.18526246
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 8990059.59454382,
+              "mapped": 8990059.59454382
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 5081063.971305562,
+              "mapped": 5081063.971305562
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 3298.750110567047,
+            "unmapped_nmvoc_tonnes": 250.19040338584708
+          },
+          "5.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 1.4123490105370036,
+              "mapped": 1.4123490105370036
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 5.649396042148014,
+              "mapped": 5.649396042148014
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 12.72163582768238,
+              "mapped": 12.72163582768238
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 50.88654331072952,
+              "mapped": 50.88654331072952
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 121.77618508231146,
+              "mapped": 121.77618508231144
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 487.10474032924583,
+              "mapped": 487.1047403292458
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 2527.8375044116588,
+              "mapped": 2527.8375044116588
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "HTAP_max_coverage_error": 3.3306690738754696e-16,
+        "HTAP_international_shipping_max_coverage_error": 3.3306690738754696e-16,
+        "MEIC_year": 2023
+      },
+      "d02": {
+        "MEIC": {
+          "total": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 4255863879.3385816,
+              "mapped": 4255863879.3385816
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 83453263.5344192,
+              "mapped": 83453263.5344192
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 533557993.1692402,
+              "mapped": 533557993.16924024
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 387911386.1792297,
+              "mapped": 387911386.17922986
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 43101265.13102554,
+              "mapped": 43101265.13102554
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 227.1601947026464,
+              "mapped": 227.16019470264644
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 908.6407788105856,
+              "mapped": 908.6407788105857
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 486.8380472381139,
+              "mapped": 486.838047238114
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 1947.3521889524557,
+              "mapped": 1947.352188952456
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 616.2970307936039,
+              "mapped": 616.2970307936039
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 2465.1881231744155,
+              "mapped": 2465.1881231744155
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 1364.1512820786656,
+              "mapped": 1364.1512820786656
+            },
+            "E_CH4": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 12060190.95916919,
+              "mapped": 12060190.95916919
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 41418625.72516076,
+              "mapped": 41418625.725160755
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 54331551.08530037,
+              "mapped": 54331551.08530038
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 67821897.34416525,
+              "mapped": 67821897.34416525
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 29203239.01662636,
+              "mapped": 29203239.016626365
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 24601047.080345124,
+              "mapped": 24601047.080345128
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 26969545.2243351,
+              "mapped": 26969545.224335093
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 108275178.88006712,
+              "mapped": 108275178.88006715
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 57196984.74560574,
+              "mapped": 57196984.745605744
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 6235303.468167777,
+              "mapped": 6235303.468167778
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 4039438.7111369926,
+              "mapped": 4039438.711136993
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 6398157.128628379,
+              "mapped": 6398157.128628379
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 294022.4608191437,
+              "mapped": 294022.4608191436
+            },
+            "E_CSL": {
+              "units": "mol",
+              "source_overlap": 904486.2016026763,
+              "mapped": 904486.2016026762
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 2348706.712612767,
+              "mapped": 2348706.712612767
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "MEIC_max_coverage_error": 3.3306690738754696e-16,
+        "HTAP": {
+          "1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 21050084.509569302,
+              "mapped": 21050084.509569302
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 116818492.16500057,
+              "mapped": 116818492.16500059
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 58509.121637011885,
+              "mapped": 58509.12163701189
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 233872772.6875604,
+              "mapped": 233872772.6875603
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 25985863.631951146,
+              "mapped": 25985863.631951146
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 43.958584047282336,
+              "mapped": 43.95858404728234
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 175.83433618912935,
+              "mapped": 175.83433618912937
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 21.97779393427021,
+              "mapped": 21.97779393427021
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 87.91117573708084,
+              "mapped": 87.91117573708084
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 153.87518189060472,
+              "mapped": 153.87518189060467
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 615.5007275624189,
+              "mapped": 615.5007275624187
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 1060938.4271539485,
+              "mapped": 1060938.4271539487
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 738099.4215422849,
+              "mapped": 738099.4215422848
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 624115.4682871366,
+              "mapped": 624115.4682871365
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 3006946.8928165175,
+              "mapped": 3006946.892816517
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 6161.124504403349,
+              "mapped": 6161.124504403349
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 11306.797302099118,
+              "mapped": 11306.797302099118
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 808.7053110274071,
+              "mapped": 808.7053110274071
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 19287.692105022317,
+              "mapped": 19287.69210502231
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 107200.40732369592,
+              "mapped": 107200.40732369592
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 167818.80940966876,
+              "mapped": 167818.80940966881
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 26629.341200986244,
+              "mapped": 26629.341200986255
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 522418.69773543597,
+              "mapped": 522418.69773543585
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 110095.09412698032,
+              "mapped": 110095.09412698029
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 17570.89371015673,
+              "mapped": 17570.893710156728
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 444.2652871707693,
+            "unmapped_nmvoc_tonnes": 2.073834508182167
+          },
+          "3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 5099505.767651355,
+              "mapped": 5099505.767651356
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 10986053.492684588,
+              "mapped": 10986053.492684586
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 106796.58550536605,
+              "mapped": 106796.58550536603
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 18640395.75634179,
+              "mapped": 18640395.756341793
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 2071155.0840379766,
+              "mapped": 2071155.0840379766
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0801061524312513,
+              "mapped": 0.08010615243125127
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.3204246097250052,
+              "mapped": 0.3204246097250051
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.00012070509200908807,
+              "mapped": 0.00012070509200908808
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0004828203680363523,
+              "mapped": 0.00048282036803635233
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 39.49057029328536,
+              "mapped": 39.49057029328535
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 157.96228117314143,
+              "mapped": 157.9622811731414
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 27.344126672793227,
+              "mapped": 27.344126672793223
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 36285.03602335993,
+              "mapped": 36285.03602335992
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 10832.199965194377,
+              "mapped": 10832.199965194375
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 6363.298922972286,
+              "mapped": 6363.298922972285
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 9100.68029736608,
+              "mapped": 9100.68029736608
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 18007.92782015348,
+              "mapped": 18007.927820153476
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 7734.34703392491,
+              "mapped": 7734.34703392491
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 119.98952141477308,
+              "mapped": 119.98952141477305
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 10419.559471161603,
+              "mapped": 10419.559471161601
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 24106.753685981348,
+              "mapped": 24106.75368598134
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 7991.87357828457,
+              "mapped": 7991.873578284569
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 11317.145185973115,
+              "mapped": 11317.145185973113
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 3035.0526688415403,
+              "mapped": 3035.0526688415407
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 7608.358859100113,
+              "mapped": 7608.358859100111
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 11.431728949334746,
+            "unmapped_nmvoc_tonnes": 3.0700365362596433
+          },
+          "4.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 40773123.38360417,
+              "mapped": 40773123.38360417
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 1665003.4955122243,
+              "mapped": 1665003.4955122238
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1329751.484327577,
+              "mapped": 1329751.4843275768
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 4302309.408579216,
+              "mapped": 4302309.408579215
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 478034.3787310241,
+              "mapped": 478034.3787310241
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.9360213257531849,
+              "mapped": 0.9360213257531848
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 3.7440853030127395,
+              "mapped": 3.744085303012739
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.7887443383038407,
+              "mapped": 0.7887443383038406
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 3.154977353215363,
+              "mapped": 3.1549773532153624
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 31.036383609091295,
+              "mapped": 31.03638360909129
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 124.14553443636518,
+              "mapped": 124.14553443636515
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 129.24550929840817,
+              "mapped": 129.24550929840817
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 150176.17178086768,
+              "mapped": 150176.17178086768
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 17530.938096406848,
+              "mapped": 17530.938096406848
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 24771.16063527461,
+              "mapped": 24771.160635274606
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 59277.961646091935,
+              "mapped": 59277.961646091935
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 54117.73084820082,
+              "mapped": 54117.73084820083
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 22680.187095512483,
+              "mapped": 22680.187095512483
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 436.9996827526766,
+              "mapped": 436.99968275267656
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 20686.268661586295,
+              "mapped": 20686.26866158629
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 38735.23475935156,
+              "mapped": 38735.234759351566
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 20387.009066708855,
+              "mapped": 20387.00906670885
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 3836.8874449191962,
+              "mapped": 3836.8874449191962
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 10104.54416427241,
+              "mapped": 10104.54416427241
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 11022.864719673042,
+              "mapped": 11022.864719673042
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 2457.4617250163656,
+              "mapped": 2457.4617250163647
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 37.39743574406476,
+            "unmapped_nmvoc_tonnes": 12.933629839858526
+          },
+          "4.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 414914.5742132885,
+              "mapped": 414914.5742132885
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 94216.3143657458,
+              "mapped": 94216.31436574581
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 221033.8636141832,
+              "mapped": 221033.8636141832
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 24559.31817935369,
+              "mapped": 24559.31817935369
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.7919577655637163,
+              "mapped": 0.7919577655637162
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 3.1678310622548653,
+              "mapped": 3.167831062254865
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.8905374253523524,
+              "mapped": 0.8905374253523523
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 3.5621497014094095,
+              "mapped": 3.562149701409409
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 2.490988999225551,
+              "mapped": 2.4909889992255505
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 9.963955996902204,
+              "mapped": 9.963955996902202
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 3.1005888980650864,
+              "mapped": 3.1005888980650864
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 2973637.0203705905,
+              "mapped": 2973637.02037059
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 123798.98701065368,
+              "mapped": 123798.98701065365
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 807218.5637491172,
+              "mapped": 807218.5637491174
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 3207520.9178041248,
+              "mapped": 3207520.9178041248
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 491362.1550518954,
+              "mapped": 491362.1550518955
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 398002.172980485,
+              "mapped": 398002.17298048513
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 15686.271655283179,
+              "mapped": 15686.271655283177
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 730358.5606867975,
+              "mapped": 730358.5606867974
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 4204084.742210001,
+              "mapped": 4204084.742210001
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 1611949.3784655267,
+              "mapped": 1611949.378465527
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 1571.3937597192132,
+            "unmapped_nmvoc_tonnes": 478.2117413507713
+          },
+          "4.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 74.8083239914317,
+              "mapped": 74.8083239914317
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.001058886085743867,
+              "mapped": 0.0010588860857438669
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.004235544342975468,
+              "mapped": 0.004235544342975467
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 2264483.107739726,
+              "mapped": 2264483.1077397256
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 7471.298080064125,
+              "mapped": 7471.298080064125
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 45494.82804133054,
+              "mapped": 45494.82804133054
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 241087.6125367961,
+              "mapped": 241087.61253679608
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 3422.3574722899148,
+              "mapped": 3422.357472289914
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 11651.657430354382,
+              "mapped": 11651.65743035438
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 20438.557664987693,
+              "mapped": 20438.557664987693
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 349113.45805494644,
+              "mapped": 349113.4580549464
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 609871.5469904195,
+              "mapped": 609871.5469904195
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 629.799095277888,
+              "mapped": 629.7990952778881
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 552.9507380220732,
+              "mapped": 552.9507380220732
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 190698.62256149226,
+              "mapped": 190698.62256149226
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 2400.315902427541,
+              "mapped": 2400.3159024275415
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 286.5588749100274,
+            "unmapped_nmvoc_tonnes": 41.35355644358452
+          },
+          "5.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 8804331.139570957,
+              "mapped": 8804331.139570955
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 29315.709070106488,
+              "mapped": 29315.70907010649
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 48461.259947479935,
+              "mapped": 48461.259947479935
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 1049514.9156957231,
+              "mapped": 1049514.9156957231
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 116612.76841063591,
+              "mapped": 116612.76841063588
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.5217369695067509,
+              "mapped": 0.5217369695067509
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 2.0869478780270034,
+              "mapped": 2.0869478780270034
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.21181543533233374,
+              "mapped": 0.21181543533233374
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.847261741329335,
+              "mapped": 0.847261741329335
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.1225227966683672,
+              "mapped": 0.12252279666836718
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.4900911866734688,
+              "mapped": 0.49009118667346874
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.13408773476442623,
+              "mapped": 0.13408773476442623
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 80356.66935268583,
+              "mapped": 80356.66935268586
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 14517.276244032611,
+              "mapped": 14517.276244032608
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 57415.09362799122,
+              "mapped": 57415.09362799122
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 212683.82183149093,
+              "mapped": 212683.8218314909
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 65732.68929596352,
+              "mapped": 65732.68929596352
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 47485.64963978832,
+              "mapped": 47485.649639788324
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 502.09903185997,
+              "mapped": 502.09903185996995
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 92045.92195197637,
+              "mapped": 92045.92195197636
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 38957.157359388846,
+              "mapped": 38957.15735938884
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 59422.75490131264,
+              "mapped": 59422.75490131263
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 45.7872214943417,
+            "unmapped_nmvoc_tonnes": 0.0038003317833667947
+          },
+          "5.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 53729.31828242062,
+              "mapped": 53729.318282420616
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 65167.97234423256,
+              "mapped": 65167.97234423256
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 31.240489488107865,
+              "mapped": 31.240489488107862
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 122513.88116671453,
+              "mapped": 122513.88116671452
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 13612.653462968281,
+              "mapped": 13612.65346296828
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.049194377792481335,
+              "mapped": 0.04919437779248133
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.19677751116992534,
+              "mapped": 0.1967775111699253
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.024597188896240667,
+              "mapped": 0.024597188896240664
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.09838875558496267,
+              "mapped": 0.09838875558496266
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.17218033121019927,
+              "mapped": 0.1721803312101992
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.6887213248407971,
+              "mapped": 0.6887213248407968
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 1414.8397476362265,
+              "mapped": 1414.8397476362265
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 507.5481095828001,
+              "mapped": 507.5481095828
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 90.74362885004626,
+              "mapped": 90.74362885004625
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 86.21132459546158,
+              "mapped": 86.21132459546158
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 529.6272538229495,
+              "mapped": 529.6272538229493
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 5.41702654393703,
+              "mapped": 5.4170265439370295
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 16.452841837635074,
+              "mapped": 16.452841837635074
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 628.0430045393856,
+              "mapped": 628.0430045393856
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 268.00269565049666,
+              "mapped": 268.00269565049666
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.1855246788278969,
+            "unmapped_nmvoc_tonnes": 0.011763539783360892
+          },
+          "5.4": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 18331.943685222606,
+              "mapped": 18331.943685222606
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 14882.89001459704,
+              "mapped": 14882.890014597038
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 145.06800940545884,
+              "mapped": 145.06800940545884
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 55122.82743226489,
+              "mapped": 55122.82743226489
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 6124.758603584987,
+              "mapped": 6124.758603584986
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.019894365369666246,
+              "mapped": 0.019894365369666246
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.07957746147866498,
+              "mapped": 0.07957746147866498
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.010900706402717335,
+              "mapped": 0.010900706402717331
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.04360282561086934,
+              "mapped": 0.043602825610869325
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.02626878639960202,
+              "mapped": 0.02626878639960202
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.10507514559840808,
+              "mapped": 0.10507514559840808
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.3553078251340552,
+              "mapped": 0.3553078251340552
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 730.9521506083156,
+              "mapped": 730.9521506083155
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 181.56855729632386,
+              "mapped": 181.56855729632383
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 119.97301766394685,
+              "mapped": 119.97301766394683
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 531.5210151003155,
+              "mapped": 531.5210151003154
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 223.74421040221853,
+              "mapped": 223.74421040221847
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 245.41801903794243,
+              "mapped": 245.4180190379424
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 2.331314530478886,
+              "mapped": 2.3313145304788856
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 390.92061691726366,
+              "mapped": 390.9206169172636
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 248.39252020235915,
+              "mapped": 248.39252020235912
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 334.1430882360081,
+              "mapped": 334.1430882360081
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 94.83320604551595,
+              "mapped": 94.83320604551595
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 96.56956536689418,
+              "mapped": 96.56956536689417
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.23738445569244698,
+              "mapped": 0.23738445569244696
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.25532017012254293,
+            "unmapped_nmvoc_tonnes": 0.05952176997998795
+          },
+          "6": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 10845327.830150917,
+              "mapped": 10845327.830150913
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 266793.1946980685,
+              "mapped": 266793.1946980685
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 169656.68738856088,
+              "mapped": 169656.68738856085
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 359678.32080197125,
+              "mapped": 359678.32080197113
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 39964.25786688569,
+              "mapped": 39964.25786688568
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.8836450373368241,
+              "mapped": 0.883645037336824
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 3.5345801493472964,
+              "mapped": 3.534580149347296
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 2.457707151531376,
+              "mapped": 2.457707151531376
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 9.830828606125504,
+              "mapped": 9.830828606125504
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 1.40962998793254,
+              "mapped": 1.40962998793254
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 5.63851995173016,
+              "mapped": 5.63851995173016
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 4.921266873981722,
+              "mapped": 4.92126687398172
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 108310.79108091087,
+              "mapped": 108310.79108091087
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 66268.46455680413,
+              "mapped": 66268.46455680412
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1557.818921012395,
+              "mapped": 1557.818921012395
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 11227.48177271922,
+              "mapped": 11227.48177271922
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 157232.39848350527,
+              "mapped": 157232.39848350524
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 34220.573960468835,
+              "mapped": 34220.573960468835
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 1.9345945964642492,
+              "mapped": 1.9345945964642492
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 41474.99560131145,
+              "mapped": 41474.99560131144
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 24886.87094252749,
+              "mapped": 24886.870942527486
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 6308.80445376354,
+              "mapped": 6308.804453763541
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 781.1407238156423,
+              "mapped": 781.1407238156423
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 27022.072419525444,
+              "mapped": 27022.072419525444
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 33556.51190533606,
+              "mapped": 33556.511905336054
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.7315269714745749,
+              "mapped": 0.7315269714745748
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 21.964163210816068,
+            "unmapped_nmvoc_tonnes": 1.6582673834512518
+          },
+          "7": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 7192.054006164939,
+              "mapped": 7192.054006164939
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 7636.408412412023,
+              "mapped": 7636.408412412022
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 31768.78198101876,
+              "mapped": 31768.781981018758
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 10133.78620640525,
+              "mapped": 10133.786206405248
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 1125.9762451561387,
+              "mapped": 1125.9762451561387
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.021496383617933233,
+              "mapped": 0.02149638361793323
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.08598553447173293,
+              "mapped": 0.08598553447173292
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.05181912879835894,
+              "mapped": 0.05181912879835893
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.20727651519343576,
+              "mapped": 0.2072765151934357
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.43925235673911783,
+              "mapped": 0.4392523567391177
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 1.7570094269564713,
+              "mapped": 1.7570094269564709
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 1.3805579038560345,
+              "mapped": 1.3805579038560345
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 60941.19687588173,
+              "mapped": 60941.196875881724
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 48779.00802919588,
+              "mapped": 48779.00802919587
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 3247.832188011367,
+              "mapped": 3247.832188011367
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 105641.8863796262,
+              "mapped": 105641.8863796262
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 25939.438825610516,
+              "mapped": 25939.438825610516
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 32819.635495673705,
+              "mapped": 32819.635495673705
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 22848.4818849195,
+              "mapped": 22848.4818849195
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 6389.309248518175,
+              "mapped": 6389.309248518175
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 2945.7833702011158,
+              "mapped": 2945.7833702011153
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 12371.25246059709,
+              "mapped": 12371.25246059709
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 13.205249002689074,
+            "unmapped_nmvoc_tonnes": 0.5742428838880532
+          },
+          "8.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 37088.227478277135,
+              "mapped": 37088.227478277135
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 91.5577432892801,
+              "mapped": 91.55774328928008
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1965.0687427244288,
+              "mapped": 1965.0687427244286
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 703.693668525976,
+              "mapped": 703.693668525976
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 78.18818539177514,
+              "mapped": 78.18818539177514
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0015572189159345471,
+              "mapped": 0.0015572189159345471
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.006228875663738189,
+              "mapped": 0.006228875663738189
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.011127819480190081,
+              "mapped": 0.01112781948019008
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.044511277920760324,
+              "mapped": 0.04451127792076032
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.004202375231095659,
+              "mapped": 0.004202375231095659
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.016809500924382634,
+              "mapped": 0.016809500924382634
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.004019484863541289,
+              "mapped": 0.004019484863541289
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 101.70769639320746,
+              "mapped": 101.70769639320744
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 61.253980882746674,
+              "mapped": 61.253980882746674
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 183.1165491261563,
+              "mapped": 183.11654912615626
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 112.63451490623304,
+              "mapped": 112.63451490623305
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 29.361213402763163,
+              "mapped": 29.36121340276316
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 149.97229708866786,
+              "mapped": 149.97229708866786
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 196.12469410436236,
+              "mapped": 196.12469410436233
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 52.2118711678382,
+              "mapped": 52.2118711678382
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.061853162324046584,
+            "unmapped_nmvoc_tonnes": 0.0
+          },
+          "8.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 2011802.952018169,
+              "mapped": 2011802.9520181688
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 54621.282859153434,
+              "mapped": 54621.28285915344
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 6069.031428794827,
+              "mapped": 6069.031428794826
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.015157833674392693,
+              "mapped": 0.015157833674392692
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.060631334697570774,
+              "mapped": 0.06063133469757077
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.044407431504817595,
+              "mapped": 0.04440743150481759
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 39662.74153661519,
+              "mapped": 39662.74153661519
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 12054.465355024973,
+              "mapped": 12054.465355024973
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 3489.653198381344,
+              "mapped": 3489.6531983813434
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 1382.8014089842975,
+              "mapped": 1382.8014089842973
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 4637.747702844505,
+              "mapped": 4637.747702844504
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 18641.369294921868,
+              "mapped": 18641.369294921864
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 18519.521148674416,
+              "mapped": 18519.521148674416
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 10466.990867498895,
+              "mapped": 10466.990867498893
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 6.7954246347727825,
+            "unmapped_nmvoc_tonnes": 0.5153921859997069
+          },
+          "8.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 33528.550459242084,
+              "mapped": 33528.55045924208
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 7925.605205980198,
+              "mapped": 7925.605205980197
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 880.6228006644665,
+              "mapped": 880.6228006644665
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.14329647799161394,
+              "mapped": 0.1432964779916139
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.5731859119664557,
+              "mapped": 0.5731859119664556
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 3.5795550471818562,
+              "mapped": 3.5795550471818562
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 79783.46424055779,
+              "mapped": 79783.46424055778
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 24248.12225105085,
+              "mapped": 24248.122251050845
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 7019.601025511109,
+              "mapped": 7019.601025511108
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 2781.5698686295773,
+              "mapped": 2781.5698686295773
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 9329.046951155371,
+              "mapped": 9329.046951155371
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 37497.988361783675,
+              "mapped": 37497.988361783675
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 37252.88510259678,
+              "mapped": 37252.885102596774
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 21054.842888568754,
+              "mapped": 21054.84288856875
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 13.669315265241941,
+            "unmapped_nmvoc_tonnes": 1.0367355469770099
+          },
+          "5.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0037982255627122424,
+              "mapped": 0.0037982255627122424
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.01519290225084897,
+              "mapped": 0.01519290225084897
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.008937004837452163,
+              "mapped": 0.008937004837452163
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.03574801934980865,
+              "mapped": 0.03574801934980865
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0472117655451744,
+              "mapped": 0.04721176554517441
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.1888470621806976,
+              "mapped": 0.18884706218069763
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.2257216252353053,
+              "mapped": 0.2257216252353053
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "HTAP_max_coverage_error": 4.440892098500626e-16,
+        "HTAP_international_shipping_max_coverage_error": 4.440892098500626e-16,
+        "MEIC_year": 2023
+      },
+      "d03": {
+        "MEIC": {
+          "total": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 6230656.653682771,
+              "mapped": 6230656.65368277
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 64741.62700525363,
+              "mapped": 64741.62700525364
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1800550.4747426098,
+              "mapped": 1800550.4747426098
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 441051.4216627168,
+              "mapped": 441051.42166271684
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 49005.71351807964,
+              "mapped": 49005.71351807964
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.3679365429677154,
+              "mapped": 0.3679365429677154
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 1.4717461718708615,
+              "mapped": 1.4717461718708615
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.8658773964489364,
+              "mapped": 0.8658773964489366
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 3.4635095857957454,
+              "mapped": 3.4635095857957463
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.682858991378308,
+              "mapped": 0.682858991378308
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 2.731435965513232,
+              "mapped": 2.731435965513232
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 1.1738624963908446,
+              "mapped": 1.1738624963908444
+            },
+            "E_CH4": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 16870.658694400077,
+              "mapped": 16870.658694400074
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 49476.29715148477,
+              "mapped": 49476.29715148477
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 63255.44105514437,
+              "mapped": 63255.44105514438
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 66204.36646311973,
+              "mapped": 66204.36646311975
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 44514.553145109436,
+              "mapped": 44514.553145109436
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 33981.06323440421,
+              "mapped": 33981.06323440421
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 45985.25605161401,
+              "mapped": 45985.256051614015
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 95006.09968700679,
+              "mapped": 95006.09968700679
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 56357.7296613643,
+              "mapped": 56357.72966136429
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 10526.231924055386,
+              "mapped": 10526.231924055384
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 7517.143317420957,
+              "mapped": 7517.143317420958
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 5828.2860868539565,
+              "mapped": 5828.286086853957
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 535.6824761721078,
+              "mapped": 535.682476172108
+            },
+            "E_CSL": {
+              "units": "mol",
+              "source_overlap": 1566.9755722979926,
+              "mapped": 1566.9755722979928
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 4201.826655677409,
+              "mapped": 4201.826655677409
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "MEIC_max_coverage_error": 2.220446049250313e-16,
+        "HTAP": {
+          "1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 645350.8006200561,
+              "mapped": 645350.8006200562
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 3527268.0577233834,
+              "mapped": 3527268.0577233834
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 1793.7663278748018,
+              "mapped": 1793.766327874802
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 7212143.711538746,
+              "mapped": 7212143.711538745
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 801349.3012820829,
+              "mapped": 801349.3012820828
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 1.3469266637600155,
+              "mapped": 1.3469266637600157
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 5.387706655040062,
+              "mapped": 5.387706655040063
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.6734233297866395,
+              "mapped": 0.6734233297866395
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 2.693693319146558,
+              "mapped": 2.693693319146558
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 4.714888057934175,
+              "mapped": 4.714888057934177
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 18.8595522317367,
+              "mapped": 18.859552231736707
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 32526.118148052166,
+              "mapped": 32526.11814805217
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 22628.56012718416,
+              "mapped": 22628.56012718416
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 19134.054286251852,
+              "mapped": 19134.054286251856
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 92186.60329142398,
+              "mapped": 92186.60329142399
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 188.88698761969135,
+              "mapped": 188.88698761969135
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 346.6423833009004,
+              "mapped": 346.6423833009004
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 24.793186692273366,
+              "mapped": 24.79318669227337
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 591.3196620600639,
+              "mapped": 591.3196620600639
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 3286.536734731631,
+              "mapped": 3286.5367347316305
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 5144.968155189912,
+              "mapped": 5144.968155189912
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 816.3990255604048,
+              "mapped": 816.3990255604049
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 16016.247362137125,
+              "mapped": 16016.247362137126
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 3375.2816821814163,
+              "mapped": 3375.281682181416
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 538.6862707165328,
+              "mapped": 538.6862707165328
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 13.620229835918606,
+            "unmapped_nmvoc_tonnes": 0.06357936003278812
+          },
+          "3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 2826.522584899689,
+              "mapped": 2826.5225848996884
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 792.4913450151769,
+              "mapped": 792.4913450151769
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 65.29447011723104,
+              "mapped": 65.29447011723104
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 1744.0346204063571,
+              "mapped": 1744.0346204063571
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 193.78162448959523,
+              "mapped": 193.7816244895952
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 3.12400225084296e-06,
+              "mapped": 3.124002250842959e-06
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 1.249600900337184e-05,
+              "mapped": 1.2496009003371836e-05
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 2.714223910516194e-07,
+              "mapped": 2.714223910516193e-07
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 1.0856895642064775e-06,
+              "mapped": 1.0856895642064773e-06
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0011643859469814613,
+              "mapped": 0.0011643859469814611
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.004657543787925845,
+              "mapped": 0.0046575437879258445
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0014864858239890142,
+              "mapped": 0.001486485823989014
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 39.974810110806374,
+              "mapped": 39.974810110806374
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 11.933711087186408,
+              "mapped": 11.933711087186408
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 7.010373806997298,
+              "mapped": 7.010373806997297
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 10.026115628827172,
+              "mapped": 10.02611562882717
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 19.839128577309445,
+              "mapped": 19.839128577309445
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 8.520841864761566,
+              "mapped": 8.520841864761564
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.13219108645101285,
+              "mapped": 0.13219108645101285
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 11.47910976386486,
+              "mapped": 11.47910976386486
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 26.558135435353844,
+              "mapped": 26.558135435353844
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 8.804555919851438,
+              "mapped": 8.804555919851438
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 12.467969702839785,
+              "mapped": 12.467969702839785
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 3.3436828899695317,
+              "mapped": 3.3436828899695317
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 8.382042130303923,
+              "mapped": 8.382042130303923
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.012594205327332865,
+            "unmapped_nmvoc_tonnes": 0.0033822242174765503
+          },
+          "4.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 332649.05799505685,
+              "mapped": 332649.0579950568
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 8587.603437589634,
+              "mapped": 8587.603437589632
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 11686.430122448397,
+              "mapped": 11686.430122448395
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 19373.474067612755,
+              "mapped": 19373.474067612755
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 2152.6082297347507,
+              "mapped": 2152.6082297347502
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.006087979674339703,
+              "mapped": 0.0060879796743397024
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.024351918697358813,
+              "mapped": 0.02435191869735881
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.004269074276089955,
+              "mapped": 0.004269074276089954
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.01707629710435982,
+              "mapped": 0.017076297104359817
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.05629414133727928,
+              "mapped": 0.05629414133727927
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.22517656534911712,
+              "mapped": 0.2251765653491171
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.18068483471871635,
+              "mapped": 0.18068483471871633
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 3935.9091028763487,
+              "mapped": 3935.9091028763482
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 459.4615644903531,
+              "mapped": 459.4615644903531
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 649.2177519044379,
+              "mapped": 649.2177519044378
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 1553.5931304951011,
+              "mapped": 1553.593130495101
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 1418.3506407611208,
+              "mapped": 1418.3506407611205
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 594.4162365146856,
+              "mapped": 594.4162365146856
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 11.453155376807,
+              "mapped": 11.453155376807
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 542.1584007913565,
+              "mapped": 542.1584007913564
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 1015.1967604677433,
+              "mapped": 1015.1967604677432
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 534.3152220125025,
+              "mapped": 534.3152220125025
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 100.5594965039146,
+              "mapped": 100.55949650391457
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 264.8260831592366,
+              "mapped": 264.8260831592366
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 288.893990807288,
+              "mapped": 288.89399080728793
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 64.406662247162,
+              "mapped": 64.40666224716199
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.9801349043846788,
+            "unmapped_nmvoc_tonnes": 0.33897249354719317
+          },
+          "4.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 5709.845140465027,
+              "mapped": 5709.845140465026
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 703.2444003117573,
+              "mapped": 703.2444003117573
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 3162.734903231576,
+              "mapped": 3162.734903231576
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 351.4149892479529,
+              "mapped": 351.4149892479528
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.009796181321144763,
+              "mapped": 0.009796181321144761
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.03918472528457905,
+              "mapped": 0.039184725284579044
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.010539701581001988,
+              "mapped": 0.010539701581001988
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.04215880632400795,
+              "mapped": 0.04215880632400795
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.03047453165054526,
+              "mapped": 0.030474531650545252
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.12189812660218104,
+              "mapped": 0.12189812660218101
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.03226500749588229,
+              "mapped": 0.032265007495882285
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 82930.15245347293,
+              "mapped": 82930.15245347291
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 3452.5629039618084,
+              "mapped": 3452.562903961808
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 22512.0813658168,
+              "mapped": 22512.0813658168
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 89452.81380645749,
+              "mapped": 89452.8138064575
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 13703.333039364157,
+              "mapped": 13703.333039364155
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 11099.667059556483,
+              "mapped": 11099.667059556483
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 437.46593511171193,
+              "mapped": 437.46593511171193
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 20368.574364838507,
+              "mapped": 20368.57436483851
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 117245.44260460707,
+              "mapped": 117245.44260460706
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 44954.783246129766,
+              "mapped": 44954.783246129766
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 43.82374955827988,
+            "unmapped_nmvoc_tonnes": 13.336588273412678
+          },
+          "4.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 53287.02026768185,
+              "mapped": 53287.02026768185
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 175.8119594081021,
+              "mapped": 175.8119594081021
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1070.5682968564333,
+              "mapped": 1070.568296856433
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 5673.188928469529,
+              "mapped": 5673.188928469528
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 80.53371268960066,
+              "mapped": 80.53371268960065
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 274.18270576683955,
+              "mapped": 274.18270576683955
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 480.95295249231026,
+              "mapped": 480.95295249231026
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 8215.21514181798,
+              "mapped": 8215.215141817978
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 14351.282804489014,
+              "mapped": 14351.282804489012
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 14.820210863987523,
+              "mapped": 14.820210863987523
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 13.011842341991319,
+              "mapped": 13.011842341991317
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 4487.452933838012,
+              "mapped": 4487.452933838011
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 56.483389831582095,
+              "mapped": 56.48338983158209
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 6.7432026863102665,
+            "unmapped_nmvoc_tonnes": 0.9731173497467712
+          },
+          "5.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 764133.2313785977,
+              "mapped": 764133.2313785976
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 3231.3563220603514,
+              "mapped": 3231.3563220603514
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 4152.176937461702,
+              "mapped": 4152.1769374617015
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 111529.89529230673,
+              "mapped": 111529.89529230671
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 12392.210588034082,
+              "mapped": 12392.210588034079
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.05800772905350121,
+              "mapped": 0.058007729053501204
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.23203091621400485,
+              "mapped": 0.23203091621400482
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.022914567589761365,
+              "mapped": 0.02291456758976136
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.09165827035904546,
+              "mapped": 0.09165827035904545
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.013002476096154132,
+              "mapped": 0.01300247609615413
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.05200990438461653,
+              "mapped": 0.05200990438461652
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.014623582363129642,
+              "mapped": 0.01462358236312964
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 7100.28906851392,
+              "mapped": 7100.289068513919
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 1282.7417892060294,
+              "mapped": 1282.7417892060294
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 5073.178927629402,
+              "mapped": 5073.178927629402
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 18792.673058311902,
+              "mapped": 18792.673058311902
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 5808.1189652561425,
+              "mapped": 5808.118965256142
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 4195.816498676243,
+              "mapped": 4195.816498676243
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 44.36530652583112,
+              "mapped": 44.365306525831116
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 8133.147611786362,
+              "mapped": 8133.14761178636
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 3442.2417052306546,
+              "mapped": 3442.2417052306537
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 5250.575222262741,
+              "mapped": 5250.57522226274
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 4.045743942261013,
+            "unmapped_nmvoc_tonnes": 0.00033579607561551284
+          },
+          "5.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.0,
+            "unmapped_nmvoc_tonnes": 0.0
+          },
+          "5.4": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 192.76169518070634,
+              "mapped": 192.7616951807063
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 89.82246152558781,
+              "mapped": 89.8224615255878
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 2.6672175602226798,
+              "mapped": 2.6672175602226793
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 836.803460214235,
+              "mapped": 836.8034602142349
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 92.9781622460261,
+              "mapped": 92.97816224602609
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0002624569693580446,
+              "mapped": 0.00026245696935804457
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0010498278774321785,
+              "mapped": 0.0010498278774321783
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.00016133182216436753,
+              "mapped": 0.00016133182216436753
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0006453272886574701,
+              "mapped": 0.0006453272886574701
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0002665145322680652,
+              "mapped": 0.00026651453226806516
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.0010660581290722608,
+              "mapped": 0.0010660581290722606
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0037158990744503846,
+              "mapped": 0.003715899074450384
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 7.625737131463272,
+              "mapped": 7.625737131463271
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 1.8942335529466625,
+              "mapped": 1.8942335529466623
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1.2516314437439875,
+              "mapped": 1.2516314437439875
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 5.545150305160639,
+              "mapped": 5.545150305160638
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 2.3342356018710344,
+              "mapped": 2.3342356018710344
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 2.560349947599576,
+              "mapped": 2.5603499475995757
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0243216902301983,
+              "mapped": 0.024321690230198298
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 4.078321489853475,
+              "mapped": 4.078321489853474
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 2.5913817517446156,
+              "mapped": 2.5913817517446156
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 3.4859837994355134,
+              "mapped": 3.4859837994355134
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.9893576481513281,
+              "mapped": 0.989357648151328
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 1.0074724040072027,
+              "mapped": 1.0074724040072027
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0024765389317201866,
+              "mapped": 0.002476538931720186
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.0026636552065612672,
+            "unmapped_nmvoc_tonnes": 0.000620967283684802
+          },
+          "6": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 671176.7129241403,
+              "mapped": 671176.7129241402
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 3683.076931818484,
+              "mapped": 3683.0769318184834
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 15021.717896248869,
+              "mapped": 15021.717896248867
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 21970.913255778843,
+              "mapped": 21970.91325577884
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 2441.212583975427,
+              "mapped": 2441.212583975427
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.04598471522331546,
+              "mapped": 0.04598471522331545
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.18393886089326184,
+              "mapped": 0.1839388608932618
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.15827527046204676,
+              "mapped": 0.15827527046204676
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.633101081848187,
+              "mapped": 0.633101081848187
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.07482026219368483,
+              "mapped": 0.07482026219368482
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.2992810487747393,
+              "mapped": 0.29928104877473927
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.07623648643494163,
+              "mapped": 0.07623648643494163
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 8324.377465429374,
+              "mapped": 8324.377465429372
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 5093.155608227196,
+              "mapped": 5093.155608227195
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 119.72835385910678,
+              "mapped": 119.72835385910676
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 862.9038282300478,
+              "mapped": 862.9038282300477
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 12084.31608438489,
+              "mapped": 12084.31608438489
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 2630.070114784636,
+              "mapped": 2630.0701147846357
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.1486859758185878,
+              "mapped": 0.1486859758185878
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 3187.618844962792,
+              "mapped": 3187.618844962792
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 1912.7153037250503,
+              "mapped": 1912.71530372505
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 484.8719975600425,
+              "mapped": 484.8719975600424
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 60.03566379459445,
+              "mapped": 60.03566379459444
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 2076.8192021629766,
+              "mapped": 2076.8192021629766
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 2579.0326959621243,
+              "mapped": 2579.0326959621243
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.056222529407505974,
+              "mapped": 0.05622252940750597
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 1.688086509704703,
+            "unmapped_nmvoc_tonnes": 0.12744846105081223
+          },
+          "7": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 4.145052943163073,
+              "mapped": 4.145052943163072
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 0.06229194313891484,
+              "mapped": 0.062291943138914826
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.04986018244301798,
+              "mapped": 0.04986018244301798
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 0.0033198195695498356,
+              "mapped": 0.0033198195695498356
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.10798341215467251,
+              "mapped": 0.10798341215467251
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.026514379946806905,
+              "mapped": 0.026514379946806905
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.03354707444128842,
+              "mapped": 0.03354707444128842
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 0.023354912724879728,
+              "mapped": 0.023354912724879724
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 0.006530926677010369,
+              "mapped": 0.006530926677010368
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0030110759158514457,
+              "mapped": 0.0030110759158514452
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.012645458152097123,
+              "mapped": 0.012645458152097121
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 1.3497940017260584e-05,
+            "unmapped_nmvoc_tonnes": 5.869708326197612e-07
+          },
+          "8.1": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 8102.5885922792495,
+              "mapped": 8102.5885922792495
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 20.553258989959303,
+              "mapped": 20.5532589899593
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 462.64962272704264,
+              "mapped": 462.6496227270426
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 160.3447846550421,
+              "mapped": 160.34478465504208
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 17.81608718389357,
+              "mapped": 17.81608718389357
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0003478870028630132,
+              "mapped": 0.0003478870028630132
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.001391548011452053,
+              "mapped": 0.001391548011452053
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.002523021958768537,
+              "mapped": 0.0025230219587685366
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.010092087835074148,
+              "mapped": 0.010092087835074147
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0008960408857092863,
+              "mapped": 0.0008960408857092862
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.003584163542837145,
+              "mapped": 0.0035841635428371446
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.0009812004864216508,
+              "mapped": 0.0009812004864216508
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 23.845824182200708,
+              "mapped": 23.845824182200705
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 14.361269701192546,
+              "mapped": 14.361269701192544
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 42.932493706594876,
+              "mapped": 42.93249370659487
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 26.407665639361323,
+              "mapped": 26.40766563936132
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 6.883867764260212,
+              "mapped": 6.883867764260211
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 35.16167561942719,
+              "mapped": 35.161675619427186
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 45.98231145969458,
+              "mapped": 45.98231145969457
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 12.241306648796872,
+              "mapped": 12.24130664879687
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.014501750469208737,
+            "unmapped_nmvoc_tonnes": 0.0
+          },
+          "8.3": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 210366.42351320473,
+              "mapped": 210366.42351320467
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 7581.9455778310685,
+              "mapped": 7581.945577831068
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 842.4383975367855,
+              "mapped": 842.4383975367853
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.0011850840412081082,
+              "mapped": 0.0011850840412081082
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.004740336164832433,
+              "mapped": 0.004740336164832433
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.003495919983834263,
+              "mapped": 0.0034959199838342624
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 2939.7419707803474,
+              "mapped": 2939.7419707803474
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 893.4586053959579,
+              "mapped": 893.4586053959578
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 258.6477780735121,
+              "mapped": 258.6477780735121
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 102.49113353630908,
+              "mapped": 102.49113353630905
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 343.7427934565725,
+              "mapped": 343.7427934565724
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 1381.6698893218907,
+              "mapped": 1381.6698893218907
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 1372.6386903752739,
+              "mapped": 1372.6386903752737
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 775.7974151271195,
+              "mapped": 775.7974151271193
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 0.5036665201187471,
+            "unmapped_nmvoc_tonnes": 0.038200083551886255
+          },
+          "8.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 383.24046984346364,
+              "mapped": 383.2404698434636
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 667.3436075149183,
+              "mapped": 667.3436075149183
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 74.14928972387982,
+              "mapped": 74.1492897238798
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.011557560414076627,
+              "mapped": 0.011557560414076625
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.04623024165630651,
+              "mapped": 0.0462302416563065
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.2889387048781112,
+              "mapped": 0.2889387048781112
+            },
+            "E_HC3": {
+              "units": "mol",
+              "source_overlap": 6148.093854483537,
+              "mapped": 6148.093854483536
+            },
+            "E_ETH": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_HC5": {
+              "units": "mol",
+              "source_overlap": 1868.5542526074826,
+              "mapped": 1868.5542526074823
+            },
+            "E_HC8": {
+              "units": "mol",
+              "source_overlap": 540.9287041704102,
+              "mapped": 540.9287041704101
+            },
+            "E_OL2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLT": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ISO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_OLI": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_TOL": {
+              "units": "mol",
+              "source_overlap": 214.34708028690292,
+              "mapped": 214.3470802869029
+            },
+            "E_XYL": {
+              "units": "mol",
+              "source_overlap": 718.8940311698069,
+              "mapped": 718.8940311698068
+            },
+            "E_HCHO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ALD": {
+              "units": "mol",
+              "source_overlap": 2889.5856302687625,
+              "mapped": 2889.5856302687625
+            },
+            "E_KET": {
+              "units": "mol",
+              "source_overlap": 2870.6980342504035,
+              "mapped": 2870.698034250403
+            },
+            "E_ORA2": {
+              "units": "mol",
+              "source_overlap": 1622.4809414144459,
+              "mapped": 1622.4809414144456
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0,
+            "input_nmvoc_tonnes": 1.0533540248871556,
+            "unmapped_nmvoc_tonnes": 0.07989058266354142
+          },
+          "5.2": {
+            "E_CO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_SO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NH3": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_NO2": {
+              "units": "mol",
+              "source_overlap": 0.0,
+              "mapped": 0.0
+            },
+            "E_ECI": {
+              "units": "tonne",
+              "source_overlap": 0.0003298723604530317,
+              "mapped": 0.0003298723604530316
+            },
+            "E_ECJ": {
+              "units": "tonne",
+              "source_overlap": 0.001319489441812127,
+              "mapped": 0.0013194894418121265
+            },
+            "E_ORGI": {
+              "units": "tonne",
+              "source_overlap": 0.0007761716842651888,
+              "mapped": 0.0007761716842651888
+            },
+            "E_ORGJ": {
+              "units": "tonne",
+              "source_overlap": 0.003104686737060755,
+              "mapped": 0.003104686737060755
+            },
+            "E_PM25I": {
+              "units": "tonne",
+              "source_overlap": 0.004126829141751208,
+              "mapped": 0.004126829141751208
+            },
+            "E_PM25J": {
+              "units": "tonne",
+              "source_overlap": 0.016507316567004833,
+              "mapped": 0.016507316567004833
+            },
+            "E_PM_10": {
+              "units": "tonne",
+              "source_overlap": 0.018218526616693764,
+              "mapped": 0.018218526616693764
+            },
+            "pm25_negative_residual_clipped_tonnes": 0.0,
+            "pmcoarse_negative_residual_clipped_tonnes": 0.0
+          }
+        },
+        "HTAP_max_coverage_error": 2.220446049250313e-16,
+        "HTAP_international_shipping_max_coverage_error": 2.220446049250313e-16,
+        "MEIC_year": 2023
+      }
+    }
+  }
+}
