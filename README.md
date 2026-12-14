@@ -1,19 +1,21 @@
 # WRF-Chem Emission Maker
 
-[中文](#中文) · [English](#english) · [数据](data/README.md) · [案例](examples/README.md) · [化学机制怎么配](docs/chemistry.md)
+[中文](#中文) · [English](#english) · [数据](data/README.md) · [案例](examples/README.md) · [化学机制](docs/chemistry.md)
 
 ## 中文
 
-给中国及周边的 WRF-Chem 跑人为排放用：读你的 `namelist.wps`，把月清单做成逐时 `wrfchemi`，支持嵌套域，按重叠面积守恒分配。
+本程序将月尺度人为源清单分配到 WRF 网格，生成 WRF-Chem 所需的逐时 `wrfchemi` 文件。网格取自 `namelist.wps`，支持多层嵌套；源格与目标格之间按重叠面积守恒分配。适用区域为中国及周边。
 
-**中国境内用 MEIC。** 这是中国自己的月清单，分行业，VOC 已按 RADM2 拆好。全球清单（比如单独用 HTAP）替不了这块。
+中国境内排放采用 MEIC。MEIC 为分行业的中国月格点清单，VOC 已按 RADM2 机制分解；全球清单不能替代境内人为源总量与空间结构。模拟域超出 MEIC 覆盖时，以 HTAP_v3 补充境外排放：程序以当月 MEIC 有效格为掩膜，掩膜内保留 MEIC，掩膜外保留 HTAP，重叠部分剔除以免重复计数；国际船舶排放在全计算域内单独保留。域完全落在 MEIC 覆盖内时，仅需 MEIC。
 
-**域伸出中国、需要境外排放时，再加 HTAP_v3。** 程序用 MEIC 有效格当掩膜：掩膜里用 MEIC，外面用 HTAP，重叠部分去掉，避免算两次。国际船舶单独保留。整个域都在 MEIC 里就只给 MEIC。
+输出物种按 RADM2 气相化学与 MADE/SORGAM 气溶胶命名，面向 WRF-Chem 4.7.1。下载 MEIC 时 VOC 机制须选 RADM2。同一套文件亦可用于 CBMZ 及 CBMZ/MOSAIC：`emiss_opt = 3`、`emiss_inpt_opt = 1`；若采用 CBMZ，生成时需设 `--no2-fraction 0`。可用的 `chem_opt`、物种清单与注意事项见 [化学机制](docs/chemistry.md)。空间拼接、时间与垂直分配见 [分配方法](docs/methodology.md)；检验与局限见 [验证](docs/validation.md)。
 
-**排放文件按 RADM2 + MADE/SORGAM 写。** MEIC 下载时 VOC 机制选 RADM2。同一份文件也能给 CBMZ、CBMZ/MOSAIC 用：`emiss_opt = 3`、`emiss_inpt_opt = 1`，跑 CBMZ 时加 `--no2-fraction 0`。常用 `chem_opt`、坑和物种细节见 [化学机制怎么配](docs/chemistry.md)。
+本程序只处理人为源。气象场、化学初边条件，以及生物源、火点、海盐和沙尘等，需按具体个例另行配置。
 
 ### 安装
 
+Python 3.10 或更高版本：
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
@@ -21,12 +23,12 @@ python -m pip install -e .
 wrf-emissions --help
 ```
 
-需要 Python 3.10+。也可用 `python -m wrf_emissions`。
+亦可使用 `python -m wrf_emissions`。
 
-### 准备数据并跑起来
+### 数据与试算
 
-1. 按 [MEIC 说明](data/meic/README.md) 准备 ZIP（案例用 `data/meic/meic_v2p0.zip`）。要补境外排放再按 [HTAP 说明](data/htap/README.md) 下载。
-2. 快速试跑（北京附近单域、跨月逐日）：
+1. 按 [MEIC 说明](data/meic/README.md) 准备清单 ZIP（算例使用 `data/meic/meic_v2p0.zip`）。需要境外排放时，再按 [HTAP 说明](data/htap/README.md) 准备九种污染物及 NMVOC 分解谱。
+2. 下列命令生成北京附近单域、跨月边界的逐日排放：
 
 ```bash
 wrf-emissions --wps examples/meic_only/namelist.wps \
@@ -34,30 +36,30 @@ wrf-emissions --wps examples/meic_only/namelist.wps \
   --mode daily --output results/meic-only
 ```
 
-换成自己的区域：把 `--wps`、MEIC 年月和 `--output` 改掉即可。[案例说明](examples/README.md) 里有嵌套域命令和接入 WRF 的步骤。
+更换区域时修改 `--wps`、MEIC 对应年月与 `--output`。嵌套域命令及接入 WRF-Chem 的步骤见 [案例](examples/README.md)。
 
-### 两种模式
+### 运行模式
 
-| 模式 | 干什么 | 输出 |
+| 模式 | 用途 | 输出 |
 | --- | --- | --- |
-| `--mode daily` | 按日期做逐时排放 | 每天一个 `wrfchemi_d…_日期` |
-| `--mode monthly` | 做某个月的代表日，天天循环用 | 每域 `wrfchemi_00z_d…` 和 `wrfchemi_12z_d…` |
+| `--mode daily` | 按 UTC 日期生成逐时排放 | 每域每日一个 `wrfchemi_d<domain>_<date>`，含结束时刻 |
+| `--mode monthly` | 指定月份的代表日，供逐日循环 | 每域 `wrfchemi_00z_d<domain>` 与 `wrfchemi_12z_d<domain>` |
 
-常用开关：`--meic-year`、`--meic-sectors`（`total` / `sectors` / `auto`）；要 HTAP 就一起给 `--htap-dir`、`--htap-year`、`--htap-voc-workbook`；时间/垂直廓线改 [config.ini](config.ini)；`--levels` 要和 WRF 的 `kemit` 一致（默认 7）。每次会写 `conservation.json` 方便对总量。
-
-本工具只做人为排放。气象、化学初边值、生物源、火点、海盐、沙尘等另外配。[分配方法](docs/methodology.md) · [验证与局限](docs/validation.md) · [化学机制怎么配](docs/chemistry.md)
+`--meic-year` 可覆盖清单年份；`--meic-sectors` 取 `total`、`sectors` 或 `auto`。启用 HTAP 时须同时给出 `--htap-dir`、`--htap-year` 与 `--htap-voc-workbook`。日变化、周变化与垂直廓线由 [config.ini](config.ini) 控制；`--levels` 须与 WRF 的 `kemit` 一致，默认均为 7。每次运行写出 `conservation.json`，记录重映射前后的月总量。
 
 ## English
 
-Builds hourly anthropogenic `wrfchemi` files for WRF-Chem over China and nearby areas. It reads your `namelist.wps`, supports nests, and remaps by overlapping area without losing mass.
+This program maps monthly anthropogenic inventories onto the WRF grid and writes hourly `wrfchemi` files for WRF-Chem. The grid is taken from `namelist.wps`, including nested domains. Mass is conserved by apportioning each source cell according to its overlap with target cells. The intended application is China and its surroundings.
 
-**Use MEIC inside China.** It is the Chinese monthly inventory, with sectors and RADM2 VOCs. A global inventory alone does not replace it.
+Emissions inside China come from MEIC, a sector-resolved monthly gridded inventory with VOCs already speciated for RADM2. A global inventory does not replace the domestic anthropogenic totals or their spatial structure. Outside MEIC coverage, HTAP_v3 supplies the remainder: valid MEIC cells form a monthly mask; MEIC is kept inside the mask, HTAP outside it, and overlapping land-sector and domestic-shipping contributions are removed. International shipping is retained over the full domain. When the domain lies entirely within MEIC coverage, MEIC alone is sufficient.
 
-**Add HTAP_v3 when the domain needs emissions outside MEIC.** Valid MEIC cells are the mask: MEIC inside, HTAP outside, overlap removed so nothing is double-counted. International shipping is kept. If the whole domain sits inside MEIC, MEIC alone is enough.
+Output species follow RADM2 gas-phase chemistry and MADE/SORGAM aerosols for WRF-Chem 4.7.1. On the MEIC download page, select RADM2 for VOC speciation. The same files can drive CBMZ and CBMZ/MOSAIC with `emiss_opt = 3` and `emiss_inpt_opt = 1`; for CBMZ, set `--no2-fraction 0` at generation time. Supported `chem_opt` values, species lists, and caveats are in [Chemistry](docs/chemistry.md). Spatial splicing and temporal–vertical allocation are in [Methodology](docs/methodology.md); checks and limits are in [Validation](docs/validation.md).
 
-**Files are written as RADM2 + MADE/SORGAM.** On the MEIC download page, choose RADM2 for VOCs. The same files also work with CBMZ and CBMZ/MOSAIC: set `emiss_opt = 3`, `emiss_inpt_opt = 1`, and pass `--no2-fraction 0` for CBMZ. See [Chemistry options](docs/chemistry.md) for `chem_opt` values and caveats.
+The program prepares anthropogenic emissions only. Meteorology, chemical initial and boundary conditions, and sources such as biogenics, open fires, sea salt, and dust are configured separately for each case.
 
-### Install
+### Installation
+
+Python 3.10 or newer:
 
 ```bash
 python -m venv .venv
@@ -66,12 +68,12 @@ python -m pip install -e .
 wrf-emissions --help
 ```
 
-Python 3.10+. Same entry point: `python -m wrf_emissions`.
+The same entry point is available as `python -m wrf_emissions`.
 
 ### Data and a first run
 
-1. Prepare the MEIC ZIP ([instructions](data/meic/README.md); examples use `data/meic/meic_v2p0.zip`). Add HTAP if you need emissions outside China ([instructions](data/htap/README.md)).
-2. Quick start near Beijing, daily across a month boundary:
+1. Prepare the MEIC ZIP ([instructions](data/meic/README.md); examples use `data/meic/meic_v2p0.zip`). For emissions outside China, prepare the nine HTAP pollutants and the NMVOC workbook ([instructions](data/htap/README.md)).
+2. The command below builds daily emissions for a single domain near Beijing across a month boundary:
 
 ```bash
 wrf-emissions --wps examples/meic_only/namelist.wps \
@@ -79,32 +81,30 @@ wrf-emissions --wps examples/meic_only/namelist.wps \
   --mode daily --output results/meic-only
 ```
 
-For your own case, change `--wps`, the MEIC months, and `--output`. [Examples](examples/README.md) cover nested domains and WRF setup.
+For another domain, change `--wps`, the MEIC months, and `--output`. Nested-domain commands and WRF-Chem coupling are in [Examples](examples/README.md).
 
-### Two modes
+### Run modes
 
-| Mode | Use | Output |
+| Mode | Purpose | Output |
 | --- | --- | --- |
-| `--mode daily` | Hourly emissions by date | One `wrfchemi_d…_date` per day |
-| `--mode monthly` | One representative day, reused every day | `wrfchemi_00z_d…` and `wrfchemi_12z_d…` per domain |
+| `--mode daily` | Hourly emissions for UTC dates | One `wrfchemi_d<domain>_<date>` per day and domain, including the end time |
+| `--mode monthly` | Representative day for a given month, reused daily | `wrfchemi_00z_d<domain>` and `wrfchemi_12z_d<domain>` per domain |
 
-Useful flags: `--meic-year`, `--meic-sectors` (`total` / `sectors` / `auto`); for HTAP pass `--htap-dir`, `--htap-year`, and `--htap-voc-workbook` together; edit profiles in [config.ini](config.ini); keep `--levels` equal to WRF `kemit` (default 7). Each run writes `conservation.json`.
-
-This tool only prepares anthropogenic emissions. Meteorology, chemical ICs/BCs, biogenics, fires, sea salt, and dust are separate. [Methodology](docs/methodology.md) · [Validation](docs/validation.md) · [Chemistry options](docs/chemistry.md)
+`--meic-year` overrides the inventory year; `--meic-sectors` is `total`, `sectors`, or `auto`. HTAP requires `--htap-dir`, `--htap-year`, and `--htap-voc-workbook` together. Hourly, weekly, and vertical profiles are set in [config.ini](config.ini). `--levels` must match WRF `kemit` (default 7). Each run writes `conservation.json` with monthly totals before and after remapping.
 
 ## 目录 / Layout
 
-| 路径 | 内容 |
+| Path | Contents |
 | --- | --- |
-| [`data/`](data/README.md) | MEIC / HTAP 怎么下、怎么放 |
-| [`examples/`](examples/README.md) | 案例命令、namelist、参考结果 |
-| [`docs/`](docs/chemistry.md) | 化学机制、分配方法、验证 |
-| [`wrf_emissions/`](wrf_emissions/) | 程序代码 |
-| [`config.ini`](config.ini) | 默认日变化、周变化、垂直廓线 |
-| [`tests/`](tests/) | 不依赖清单的冒烟测试 |
-| `results/` | 本地输出（Git 忽略） |
+| [`data/`](data/README.md) | MEIC and HTAP acquisition and placement |
+| [`examples/`](examples/README.md) | Example commands, namelists, reference output |
+| [`docs/`](docs/chemistry.md) | Chemistry options, methodology, validation |
+| [`wrf_emissions/`](wrf_emissions/) | Source code |
+| [`config.ini`](config.ini) | Default diurnal, weekly, and vertical profiles |
+| [`tests/`](tests/) | Inventory-free smoke tests |
+| `results/` | Local run output (ignored by Git) |
 
-清单 ZIP 和生成的 NetCDF 只留在本地，不进 Git。
+Inventory archives and generated NetCDF files remain local and are not tracked.
 
 ## 测试 / Tests
 
