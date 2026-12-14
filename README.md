@@ -4,7 +4,37 @@
 
 ## 中文
 
-本工具把 MEIC 和可选的 HTAP_v3 月格点人为排放转换成逐时 `wrfchemi` 文件。它从 `namelist.wps` 读取 WRF 网格，支持多层嵌套，并按源网格与目标网格的重叠面积保守分配。输出面向 WRF-Chem 4.7.1 的 RADM2 + MADE/SORGAM（`chem_opt = 2`、`emiss_opt = 3`、`emiss_inpt_opt = 1`）。
+本工具为中国及周边的 WRF-Chem 模拟生成逐时人为排放 `wrfchemi`。中国境内用 MEIC；模拟域伸出 MEIC 覆盖范围时，用 HTAP_v3 补境外。程序从 `namelist.wps` 读取网格，支持多层嵌套，并按源格与目标格的重叠面积做守恒分配。
+
+### 中国区为什么用 MEIC
+
+MEIC 是中国月尺度人为源清单：分行业，VOC 已按 RADM2 分解，有效格约 0.25°，覆盖中国陆域及清单给出的近海格点。中国区模拟的境内排放用这一套，不用全球清单替换。
+
+HTAP_v3 是全球清单，活动水平和污染控制与 MEIC 不是同一套数据。它在这里只填 MEIC 盖不到的地方。程序用当月 MEIC 有效格做掩膜：与掩膜相交的 HTAP 地面源和国内船舶会被去掉，避免和 MEIC 算两次；掩膜以外的 HTAP 保留。国际船舶在整个模拟域内单独保留。沿海和国界按 MEIC 的 0.25° 有效格衔接，交接处可以有明显梯度。
+
+- 模拟域整个落在 MEIC 掩膜里时，只提供 MEIC。掩膜外排放为零。
+- 域包含中国以外的陆域、或需要境外排放时，同时提供 HTAP_v3。三层华东案例就是这样，并用 2018 年同月的 HTAP 作为 2023 年境外排放的代理。
+- 模拟区不在中国、只需要一套全球清单时，直接处理 HTAP 即可。本工具解决的是境内 MEIC、境外 HTAP 这一套拼接。
+
+### 支持的化学参数化方案
+
+只生成 **RADM2 气相化学 + MADE/SORGAM 气溶胶**（WRF-Chem 4.7.1）的人为排放。`namelist.input` 与排放文件配套使用：
+
+| 参数 | 取值 | 作用 |
+| --- | --- | --- |
+| `chem_opt` | `2` | RADM2 + MADE/SORGAM |
+| `emiss_opt` | `3` | 该机制的人为排放物种 |
+| `emiss_inpt_opt` | `1` | 从 `wrfchemi*`（`auxinput5`）读入 |
+| `kemit` | 默认 `7`，与 `--levels` 相同 | 排放层数 |
+| `io_style_emissions` | 逐日 `2`，代表日 `1` | 按日期读文件，或每日循环 `00z`/`12z` |
+
+MEIC 必须是已按 RADM2 分解的 VOC 产品，成员名如 `RADM2_ETH.nc`。常规污染物为 `SO2`、`NOx`、`CO`、`NH3`、`PM10`、`PM25`、`BC`、`OC`。HTAP 只有 NMVOC 总量，程序用 JRC 的 GEIA 分区质量谱归并到同一组 RADM2 物种，默认亚洲谱（`--htap-voc-region`）。
+
+写出的气体是 `E_SO2`、`E_NO`、`E_NO2`、`E_CO`、`E_NH3`，以及 `E_CH4`、`E_ETH`、`E_HC3`、`E_HC5`、`E_HC8`、`E_OL2`、`E_OLT`、`E_OLI`、`E_TOL`、`E_XYL`、`E_HCHO`、`E_ALD`、`E_KET`、`E_ISO`、`E_CSL`、`E_ORA2`，单位 mol km⁻² h⁻¹。NOx 先按 NO₂ 当量换成摩尔，默认 90% 记入 NO、10% 记入 NO₂（`--no2-fraction`）。
+
+颗粒物是 MADE/SORGAM 的 `E_ECI`、`E_ECJ`、`E_ORGI`、`E_ORGJ`、`E_PM25I`、`E_PM25J`、`E_PM_10`。BC 进入 EC，OC 按质量系数 1.0 进入有机气溶胶，PM₂.₅ 减去 BC 和 OC 的剩余进入 PM25，PM₁₀ 减去 PM₂.₅ 进入 PM_10。细模态 I/J 按 20%/80% 拆分。NetCDF 单位属性为 `ug/m3 m/s`（即 µg m⁻² s⁻¹）。
+
+同一机制里还有清单没有单列来源的变量，文件里写零：`E_TERP`、`E_HONO`、`E_CO2`、`E_HCL`、`E_CH3CL`，以及一次硫酸盐、一次硝酸盐、海盐、氯和生物质燃烧有机气溶胶（`E_SO4I/J`、`E_NO3I/J`、`E_NAAI/J`、`E_CLI/J`、`E_ORGI_A/J`、`E_ORGI_BB/J` 等）。CBMZ、RACM、MOZART、SAPRC，以及 MOSAIC、GOCART，使用另一套排放变量名；那些 `chem_opt` 不读这套 `E_*` 字段。换机制需要另做物种映射。转换假设见 [分配方法](docs/methodology.md)。
 
 ### 安装和运行
 
@@ -29,7 +59,37 @@
 
 ## English
 
-This tool converts gridded monthly anthropogenic emissions from MEIC and optionally HTAP_v3 into hourly `wrfchemi` files. It reads the WRF grid from `namelist.wps`, supports nested domains, and conservatively distributes emissions by source–target cell overlap. The output targets WRF-Chem 4.7.1 with RADM2 + MADE/SORGAM (`chem_opt = 2`, `emiss_opt = 3`, `emiss_inpt_opt = 1`).
+This tool builds hourly anthropogenic `wrfchemi` files for WRF-Chem simulations over China and its surroundings. MEIC supplies emissions inside China. HTAP_v3 fills the part of the domain outside MEIC coverage. The tool reads the grid from `namelist.wps`, supports nested domains, and conservatively remaps emissions by source–target cell overlap.
+
+### Why MEIC for China
+
+MEIC is the monthly Chinese anthropogenic inventory: sector-resolved, with VOCs already speciated for RADM2, on roughly 0.25° valid cells covering China's land and the near-shore cells the inventory provides. Simulations over China use it for emissions inside that mask. A global inventory is not a substitute for those totals.
+
+HTAP_v3 is a global inventory. Its activity data and control information differ from MEIC, so this tool uses it only where MEIC has no valid cell. Each month's valid MEIC cells form a mask. HTAP land sectors and domestic shipping that overlap the mask are removed, so those emissions are not counted twice. HTAP outside the mask is kept. International shipping is kept over the whole domain. Along coasts and national borders the join follows the 0.25° MEIC cells, and the gradient there can be steep.
+
+- If the whole domain lies inside the MEIC mask, supply MEIC only. Emissions outside the mask are zero.
+- If the domain includes land outside China, or the simulation needs emissions from outside China, supply HTAP_v3 as well. The three-nest eastern-China examples do this, and use HTAP for the same month of 2018 as a proxy for 2023 emissions outside MEIC.
+- If the domain is outside China and a single global inventory is enough, process HTAP directly. This tool is the China splice: MEIC inside the mask, HTAP outside it.
+
+### Supported chemical parameterization
+
+The files contain anthropogenic emissions for **RADM2 gas chemistry with MADE/SORGAM aerosols** in WRF-Chem 4.7.1. Match `namelist.input` to that package:
+
+| Option | Value | Role |
+| --- | --- | --- |
+| `chem_opt` | `2` | RADM2 + MADE/SORGAM |
+| `emiss_opt` | `3` | Anthropogenic species for that package |
+| `emiss_inpt_opt` | `1` | Read `wrfchemi*` through `auxinput5` |
+| `kemit` | `7` by default, equal to `--levels` | Number of emission layers |
+| `io_style_emissions` | `2` for daily files, `1` for a representative day | Dated files, or the `00z`/`12z` pair repeated each day |
+
+The MEIC ZIP must include VOCs already speciated for RADM2, with members such as `RADM2_ETH.nc`. The conventional pollutants are `SO2`, `NOx`, `CO`, `NH3`, `PM10`, `PM25`, `BC`, and `OC`. HTAP provides bulk NMVOC. The tool lumps it into the same RADM2 groups with JRC's regional GEIA mass profiles. The default region is Asia (`--htap-voc-region`).
+
+Gas variables are `E_SO2`, `E_NO`, `E_NO2`, `E_CO`, `E_NH3`, and `E_CH4`, `E_ETH`, `E_HC3`, `E_HC5`, `E_HC8`, `E_OL2`, `E_OLT`, `E_OLI`, `E_TOL`, `E_XYL`, `E_HCHO`, `E_ALD`, `E_KET`, `E_ISO`, `E_CSL`, `E_ORA2`, in mol km⁻² h⁻¹. NOx mass is converted from NO₂ equivalents; 90% is assigned to NO and 10% to NO₂ by default (`--no2-fraction`).
+
+Particle variables follow MADE/SORGAM: `E_ECI`, `E_ECJ`, `E_ORGI`, `E_ORGJ`, `E_PM25I`, `E_PM25J`, and `E_PM_10`. BC becomes EC. OC becomes organic aerosol with a mass factor of 1.0. PM₂.₅ minus BC and OC becomes PM25. PM₁₀ minus PM₂.₅ becomes PM_10. Fine modes I/J are split 20%/80%. The NetCDF units attribute is `ug/m3 m/s` (µg m⁻² s⁻¹).
+
+The mechanism also expects species the inventories do not supply. Those variables are written as zero: `E_TERP`, `E_HONO`, `E_CO2`, `E_HCL`, `E_CH3CL`, plus primary sulfate and nitrate, sea salt, chloride, and biomass-burning organic aerosol (`E_SO4I/J`, `E_NO3I/J`, `E_NAAI/J`, `E_CLI/J`, `E_ORGI_A/J`, `E_ORGI_BB/J`). CBMZ, RACM, MOZART, SAPRC, MOSAIC, and GOCART use different emission variable names. Those `chem_opt` settings do not read this `E_*` set. Another mechanism needs its own species map. Conversion assumptions are in the [methodology](docs/methodology.md).
 
 ### Install and run
 
